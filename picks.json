@@ -1,50 +1,50 @@
 {
- "updated": "2026-12-16T05:13:44Z",
+ "updated": "2026-12-16T07:13:46Z",
  "since": "2026-10-18",
  "through": "2026-12-15",
  "unit_usd": 100,
  "windows": {
   "7d": {
    "days": 7,
-   "bets": 15,
+   "bets": 16,
    "wins": 11,
-   "losses": 4,
+   "losses": 5,
    "pushes": 0,
-   "win_rate": 0.733,
-   "net_units": 6.33,
-   "net_usd": 633,
-   "roi_pct": 42.2,
-   "max_drawdown_units": 1.0,
+   "win_rate": 0.688,
+   "net_units": 5.33,
+   "net_usd": 533,
+   "roi_pct": 33.3,
+   "max_drawdown_units": 1.06,
    "winning_days": 5,
-   "losing_days": 0
+   "losing_days": 1
   },
   "30d": {
    "days": 30,
-   "bets": 109,
+   "bets": 110,
    "wins": 57,
-   "losses": 52,
+   "losses": 53,
    "pushes": 0,
-   "win_rate": 0.523,
-   "net_units": 1.21,
-   "net_usd": 121,
-   "roi_pct": 1.1,
+   "win_rate": 0.518,
+   "net_units": 0.21,
+   "net_usd": 21,
+   "roi_pct": 0.2,
    "max_drawdown_units": 17.45,
    "winning_days": 17,
-   "losing_days": 8
+   "losing_days": 9
   },
   "all": {
    "days": 59,
-   "bets": 380,
+   "bets": 381,
    "wins": 192,
-   "losses": 183,
+   "losses": 184,
    "pushes": 5,
-   "win_rate": 0.512,
-   "net_units": -6.63,
-   "net_usd": -663,
-   "roi_pct": -1.7,
+   "win_rate": 0.511,
+   "net_units": -7.63,
+   "net_usd": -763,
+   "roi_pct": -2.0,
    "max_drawdown_units": 19.56,
    "winning_days": 30,
-   "losing_days": 24
+   "losing_days": 25
   }
  },
  "by_sport_30d": [
@@ -62,15 +62,15 @@
   },
   {
    "sport": "Basketball",
-   "bets": 19,
+   "bets": 20,
    "wins": 9,
-   "losses": 10,
+   "losses": 11,
    "pushes": 0,
-   "win_rate": 0.474,
-   "net_units": -2.92,
-   "net_usd": -292,
-   "roi_pct": -15.4,
-   "staked_usd": 1900
+   "win_rate": 0.45,
+   "net_units": -3.92,
+   "net_usd": -392,
+   "roi_pct": -19.6,
+   "staked_usd": 2000
   },
   {
    "sport": "Hockey",
@@ -98,6 +98,21 @@
   }
  ],
  "picks": [
+  {
+   "pick": "BRB-0401",
+   "date": "2026-12-15",
+   "kickoff": "2026-12-15T23:00-05:00",
+   "sport": "Basketball",
+   "league": "NBA",
+   "match": "Denver – Portland",
+   "market": "Total",
+   "bet": "Over 235 points",
+   "odds": 1.89,
+   "odds_us": "-112",
+   "result": "loss",
+   "units": -1.0,
+   "net_usd": -100
+  },
   {
    "pick": "BRB-0400",
    "date": "2026-12-14",
