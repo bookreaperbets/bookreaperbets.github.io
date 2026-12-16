@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-15T05:12:56Z",
+ "updated": "2026-12-16T05:13:44Z",
  "since": "2026-09-11",
  "unit_usd": 100,
  "windows": {
   "7d": {
    "days": 7,
-   "bets": 20,
-   "wins": 14,
-   "losses": 6,
+   "bets": 15,
+   "wins": 11,
+   "losses": 4,
    "pushes": 0,
-   "win_rate": 0.7,
-   "net_units": 6.35,
-   "net_usd": 635,
-   "roi_pct": 31.8,
-   "max_drawdown_units": 2.0,
-   "winning_days": 6,
+   "win_rate": 0.733,
+   "net_units": 6.33,
+   "net_usd": 633,
+   "roi_pct": 42.2,
+   "max_drawdown_units": 1.0,
+   "winning_days": 5,
    "losing_days": 0
   },
   "30d": {
