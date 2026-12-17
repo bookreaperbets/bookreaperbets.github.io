@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T07:13:46Z",
+ "updated": "2026-12-17T05:14:34Z",
  "since": "2026-10-18",
- "through": "2026-12-15",
+ "through": "2026-12-16",
  "unit_usd": 100,
  "windows": {
   "7d": {
@@ -20,20 +20,20 @@
   },
   "30d": {
    "days": 30,
-   "bets": 110,
-   "wins": 57,
-   "losses": 53,
+   "bets": 106,
+   "wins": 55,
+   "losses": 51,
    "pushes": 0,
-   "win_rate": 0.518,
-   "net_units": 0.21,
-   "net_usd": 21,
-   "roi_pct": 0.2,
+   "win_rate": 0.519,
+   "net_units": -0.1,
+   "net_usd": -10,
+   "roi_pct": -0.1,
    "max_drawdown_units": 17.45,
-   "winning_days": 17,
+   "winning_days": 16,
    "losing_days": 9
   },
   "all": {
-   "days": 59,
+   "days": 60,
    "bets": 381,
    "wins": 192,
    "losses": 184,
@@ -62,15 +62,15 @@
   },
   {
    "sport": "Basketball",
-   "bets": 20,
-   "wins": 9,
-   "losses": 11,
+   "bets": 17,
+   "wins": 8,
+   "losses": 9,
    "pushes": 0,
-   "win_rate": 0.45,
-   "net_units": -3.92,
-   "net_usd": -392,
-   "roi_pct": -19.6,
-   "staked_usd": 2000
+   "win_rate": 0.471,
+   "net_units": -3.18,
+   "net_usd": -318,
+   "roi_pct": -18.7,
+   "staked_usd": 1700
   },
   {
    "sport": "Hockey",
@@ -86,15 +86,15 @@
   },
   {
    "sport": "Soccer",
-   "bets": 48,
-   "wins": 25,
+   "bets": 47,
+   "wins": 24,
    "losses": 23,
    "pushes": 0,
-   "win_rate": 0.521,
-   "net_units": -3.71,
-   "net_usd": -371,
-   "roi_pct": -7.7,
-   "staked_usd": 4800
+   "win_rate": 0.511,
+   "net_units": -4.76,
+   "net_usd": -476,
+   "roi_pct": -10.1,
+   "staked_usd": 4700
   }
  ],
  "picks": [
