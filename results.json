@@ -1,46 +1,46 @@
 {
- "updated": "2026-12-22T06:18:39Z",
+ "updated": "2026-12-23T05:04:33Z",
  "since": "2026-09-11",
  "unit_usd": 100,
  "windows": {
   "7d": {
    "days": 7,
-   "bets": 16,
-   "wins": 9,
-   "losses": 7,
+   "bets": 18,
+   "wins": 12,
+   "losses": 6,
    "pushes": 0,
-   "win_rate": 0.562,
-   "net_units": 2.14,
-   "net_usd": 214,
-   "roi_pct": 13.4,
+   "win_rate": 0.667,
+   "net_units": 4.98,
+   "net_usd": 498,
+   "roi_pct": 27.7,
    "max_drawdown_units": 3.16,
-   "winning_days": 3,
-   "losing_days": 3
+   "winning_days": 4,
+   "losing_days": 2
   },
   "30d": {
    "days": 30,
-   "bets": 77,
-   "wins": 46,
-   "losses": 31,
+   "bets": 79,
+   "wins": 49,
+   "losses": 30,
    "pushes": 0,
-   "win_rate": 0.597,
-   "net_units": 13.3,
-   "net_usd": 1330,
-   "roi_pct": 17.3,
+   "win_rate": 0.62,
+   "net_units": 16.14,
+   "net_usd": 1614,
+   "roi_pct": 20.4,
    "max_drawdown_units": 6.31,
-   "winning_days": 16,
-   "losing_days": 9
+   "winning_days": 17,
+   "losing_days": 8
   },
   "91d": {
    "days": 91,
-   "bets": 194,
-   "wins": 117,
-   "losses": 77,
+   "bets": 191,
+   "wins": 116,
+   "losses": 75,
    "pushes": 0,
-   "win_rate": 0.603,
-   "net_units": 36.16,
-   "net_usd": 3616,
-   "roi_pct": 18.6,
+   "win_rate": 0.607,
+   "net_units": 36.14,
+   "net_usd": 3614,
+   "roi_pct": 18.9,
    "max_drawdown_units": 6.31,
    "winning_days": 46,
    "losing_days": 21
@@ -61,15 +61,15 @@
   },
   {
    "sport": "Basketball",
-   "bets": 11,
+   "bets": 10,
    "wins": 4,
-   "losses": 7,
+   "losses": 6,
    "pushes": 0,
-   "win_rate": 0.364,
-   "net_units": -3.37,
-   "net_usd": -337,
-   "roi_pct": -30.7,
-   "staked_usd": 1100
+   "win_rate": 0.4,
+   "net_units": -2.37,
+   "net_usd": -237,
+   "roi_pct": -23.7,
+   "staked_usd": 1000
   },
   {
    "sport": "Hockey",
@@ -85,15 +85,15 @@
   },
   {
    "sport": "Soccer",
-   "bets": 33,
-   "wins": 22,
+   "bets": 36,
+   "wins": 25,
    "losses": 11,
    "pushes": 0,
-   "win_rate": 0.667,
-   "net_units": 4.91,
-   "net_usd": 491,
-   "roi_pct": 14.9,
-   "staked_usd": 3300
+   "win_rate": 0.694,
+   "net_units": 6.75,
+   "net_usd": 675,
+   "roi_pct": 18.7,
+   "staked_usd": 3600
   }
  ]
 }
