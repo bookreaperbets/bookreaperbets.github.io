@@ -1,49 +1,49 @@
 {
- "updated": "2026-12-26T05:07:03Z",
+ "updated": "2026-12-26T06:22:07Z",
  "since": "2026-09-11",
  "unit_usd": 100,
  "windows": {
   "7d": {
    "days": 7,
-   "bets": 15,
+   "bets": 16,
    "wins": 9,
-   "losses": 6,
+   "losses": 7,
    "pushes": 0,
-   "win_rate": 0.6,
-   "net_units": 1.44,
-   "net_usd": 144,
-   "roi_pct": 9.6,
-   "max_drawdown_units": 3.16,
+   "win_rate": 0.562,
+   "net_units": 0.44,
+   "net_usd": 44,
+   "roi_pct": 2.8,
+   "max_drawdown_units": 3.32,
    "winning_days": 2,
-   "losing_days": 3
+   "losing_days": 4
   },
   "30d": {
    "days": 30,
-   "bets": 68,
+   "bets": 69,
    "wins": 39,
-   "losses": 29,
+   "losses": 30,
    "pushes": 0,
-   "win_rate": 0.574,
-   "net_units": 6.33,
-   "net_usd": 633,
-   "roi_pct": 9.3,
+   "win_rate": 0.565,
+   "net_units": 5.33,
+   "net_usd": 533,
+   "roi_pct": 7.7,
    "max_drawdown_units": 6.31,
    "winning_days": 14,
-   "losing_days": 9
+   "losing_days": 10
   },
   "91d": {
    "days": 91,
-   "bets": 190,
+   "bets": 191,
    "wins": 115,
-   "losses": 75,
+   "losses": 76,
    "pushes": 0,
-   "win_rate": 0.605,
-   "net_units": 34.57,
-   "net_usd": 3457,
-   "roi_pct": 18.2,
+   "win_rate": 0.602,
+   "net_units": 33.57,
+   "net_usd": 3357,
+   "roi_pct": 17.6,
    "max_drawdown_units": 6.31,
    "winning_days": 45,
-   "losing_days": 21
+   "losing_days": 22
   }
  },
  "by_sport_30d": [
@@ -61,15 +61,15 @@
   },
   {
    "sport": "Basketball",
-   "bets": 10,
+   "bets": 11,
    "wins": 3,
-   "losses": 7,
+   "losses": 8,
    "pushes": 0,
-   "win_rate": 0.3,
-   "net_units": -4.3,
-   "net_usd": -430,
-   "roi_pct": -43.0,
-   "staked_usd": 1000
+   "win_rate": 0.273,
+   "net_units": -5.3,
+   "net_usd": -530,
+   "roi_pct": -48.2,
+   "staked_usd": 1100
   },
   {
    "sport": "Hockey",
