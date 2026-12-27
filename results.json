@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-26T06:22:07Z",
+ "updated": "2026-12-27T05:07:49Z",
  "since": "2026-09-11",
  "unit_usd": 100,
  "windows": {
   "7d": {
    "days": 7,
-   "bets": 16,
-   "wins": 9,
+   "bets": 12,
+   "wins": 5,
    "losses": 7,
    "pushes": 0,
-   "win_rate": 0.562,
-   "net_units": 0.44,
-   "net_usd": 44,
-   "roi_pct": 2.8,
-   "max_drawdown_units": 3.32,
-   "winning_days": 2,
-   "losing_days": 4
+   "win_rate": 0.417,
+   "net_units": -3.47,
+   "net_usd": -347,
+   "roi_pct": -28.9,
+   "max_drawdown_units": 3.47,
+   "winning_days": 1,
+   "losing_days": 5
   },
   "30d": {
    "days": 30,
-   "bets": 69,
-   "wins": 39,
-   "losses": 30,
+   "bets": 71,
+   "wins": 40,
+   "losses": 31,
    "pushes": 0,
-   "win_rate": 0.565,
-   "net_units": 5.33,
-   "net_usd": 533,
-   "roi_pct": 7.7,
+   "win_rate": 0.563,
+   "net_units": 5.18,
+   "net_usd": 518,
+   "roi_pct": 7.3,
    "max_drawdown_units": 6.31,
    "winning_days": 14,
-   "losing_days": 10
+   "losing_days": 11
   },
   "91d": {
    "days": 91,
@@ -38,9 +38,9 @@
    "losses": 76,
    "pushes": 0,
    "win_rate": 0.602,
-   "net_units": 33.57,
-   "net_usd": 3357,
-   "roi_pct": 17.6,
+   "net_units": 34.05,
+   "net_usd": 3405,
+   "roi_pct": 17.8,
    "max_drawdown_units": 6.31,
    "winning_days": 45,
    "losing_days": 22
@@ -73,27 +73,27 @@
   },
   {
    "sport": "Hockey",
-   "bets": 23,
+   "bets": 24,
    "wins": 13,
-   "losses": 10,
+   "losses": 11,
    "pushes": 0,
-   "win_rate": 0.565,
-   "net_units": 6.37,
-   "net_usd": 637,
-   "roi_pct": 27.7,
-   "staked_usd": 2300
+   "win_rate": 0.542,
+   "net_units": 5.37,
+   "net_usd": 537,
+   "roi_pct": 22.4,
+   "staked_usd": 2400
   },
   {
    "sport": "Soccer",
-   "bets": 33,
-   "wins": 22,
+   "bets": 34,
+   "wins": 23,
    "losses": 11,
    "pushes": 0,
-   "win_rate": 0.667,
-   "net_units": 4.95,
-   "net_usd": 495,
-   "roi_pct": 15.0,
-   "staked_usd": 3300
+   "win_rate": 0.676,
+   "net_units": 5.8,
+   "net_usd": 580,
+   "roi_pct": 17.1,
+   "staked_usd": 3400
   }
  ]
 }
