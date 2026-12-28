@@ -1,49 +1,49 @@
 {
- "updated": "2026-12-28T02:53:25Z",
+ "updated": "2026-12-28T04:53:29Z",
  "since": "2026-09-11",
  "unit_usd": 100,
  "windows": {
   "7d": {
    "days": 7,
-   "bets": 10,
-   "wins": 5,
-   "losses": 5,
+   "bets": 14,
+   "wins": 6,
+   "losses": 8,
    "pushes": 0,
-   "win_rate": 0.5,
-   "net_units": -1.47,
-   "net_usd": -147,
-   "roi_pct": -14.7,
-   "max_drawdown_units": 2.16,
+   "win_rate": 0.429,
+   "net_units": -3.64,
+   "net_usd": -364,
+   "roi_pct": -26.0,
+   "max_drawdown_units": 3.64,
    "winning_days": 1,
    "losing_days": 3
   },
   "30d": {
    "days": 30,
-   "bets": 63,
-   "wins": 38,
-   "losses": 25,
+   "bets": 77,
+   "wins": 48,
+   "losses": 29,
    "pushes": 0,
-   "win_rate": 0.603,
-   "net_units": 9.35,
-   "net_usd": 935,
-   "roi_pct": 14.8,
-   "max_drawdown_units": 5.17,
-   "winning_days": 13,
-   "losing_days": 7
+   "win_rate": 0.623,
+   "net_units": 13.82,
+   "net_usd": 1382,
+   "roi_pct": 17.9,
+   "max_drawdown_units": 5.0,
+   "winning_days": 14,
+   "losing_days": 6
   },
   "91d": {
    "days": 91,
-   "bets": 176,
-   "wins": 108,
-   "losses": 68,
+   "bets": 191,
+   "wins": 119,
+   "losses": 72,
    "pushes": 0,
-   "win_rate": 0.614,
-   "net_units": 35.59,
-   "net_usd": 3559,
-   "roi_pct": 20.2,
-   "max_drawdown_units": 5.17,
-   "winning_days": 43,
-   "losing_days": 18
+   "win_rate": 0.623,
+   "net_units": 41.08,
+   "net_usd": 4108,
+   "roi_pct": 21.5,
+   "max_drawdown_units": 5.0,
+   "winning_days": 45,
+   "losing_days": 17
   }
  },
  "by_sport_30d": [
@@ -85,15 +85,15 @@
   },
   {
    "sport": "Soccer",
-   "bets": 33,
-   "wins": 23,
-   "losses": 10,
+   "bets": 47,
+   "wins": 33,
+   "losses": 14,
    "pushes": 0,
-   "win_rate": 0.697,
-   "net_units": 6.8,
-   "net_usd": 680,
-   "roi_pct": 20.6,
-   "staked_usd": 3300
+   "win_rate": 0.702,
+   "net_units": 11.26,
+   "net_usd": 1126,
+   "roi_pct": 24.0,
+   "staked_usd": 4700
   }
  ]
 }
