@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:11:13Z",
+ "updated": "2027-01-01T05:12:03Z",
  "since": "2026-09-11",
  "unit_usd": 100,
  "windows": {
@@ -33,17 +33,17 @@
   },
   "91d": {
    "days": 91,
-   "bets": 184,
-   "wins": 114,
-   "losses": 69,
+   "bets": 181,
+   "wins": 113,
+   "losses": 67,
    "pushes": 1,
-   "win_rate": 0.623,
-   "net_units": 39.67,
-   "net_usd": 3967,
-   "roi_pct": 21.6,
+   "win_rate": 0.628,
+   "net_units": 40.91,
+   "net_usd": 4091,
+   "roi_pct": 22.6,
    "max_drawdown_units": 5.17,
    "winning_days": 43,
-   "losing_days": 17
+   "losing_days": 16
   }
  },
  "by_sport_30d": [
