@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:12:03Z",
+ "updated": "2027-01-02T05:12:53Z",
  "since": "2026-09-11",
  "unit_usd": 100,
  "windows": {
@@ -19,16 +19,16 @@
   },
   "30d": {
    "days": 30,
-   "bets": 67,
-   "wins": 41,
-   "losses": 25,
+   "bets": 60,
+   "wins": 36,
+   "losses": 23,
    "pushes": 1,
-   "win_rate": 0.621,
-   "net_units": 11.53,
-   "net_usd": 1153,
-   "roi_pct": 17.2,
+   "win_rate": 0.61,
+   "net_units": 9.32,
+   "net_usd": 932,
+   "roi_pct": 15.5,
    "max_drawdown_units": 4.82,
-   "winning_days": 13,
+   "winning_days": 12,
    "losing_days": 6
   },
   "91d": {
@@ -73,27 +73,27 @@
   },
   {
    "sport": "Hockey",
-   "bets": 23,
-   "wins": 12,
-   "losses": 11,
+   "bets": 20,
+   "wins": 10,
+   "losses": 10,
    "pushes": 0,
-   "win_rate": 0.522,
-   "net_units": 4.26,
-   "net_usd": 426,
-   "roi_pct": 18.5,
-   "staked_usd": 2300
+   "win_rate": 0.5,
+   "net_units": 2.93,
+   "net_usd": 293,
+   "roi_pct": 14.7,
+   "staked_usd": 2000
   },
   {
    "sport": "Soccer",
-   "bets": 39,
-   "wins": 28,
-   "losses": 10,
+   "bets": 35,
+   "wins": 25,
+   "losses": 9,
    "pushes": 1,
-   "win_rate": 0.737,
-   "net_units": 10.4,
-   "net_usd": 1040,
-   "roi_pct": 26.7,
-   "staked_usd": 3900
+   "win_rate": 0.735,
+   "net_units": 9.52,
+   "net_usd": 952,
+   "roi_pct": 27.2,
+   "staked_usd": 3500
   }
  ]
 }
